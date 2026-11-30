@@ -58,7 +58,7 @@ Each command under `bot.commands` may have:
 | Key | What the bot does with it |
 |---|---|
 | `button` | Shows a button with this text; typing the text also runs the command |
-| `triggers` | Extra phrases that run the command, e.g. `"timetable"`. Optional, and may differ per language |
+| `triggers` | Extra phrases that run the command, e.g. `"timetable"`. Optional, and may differ per language. No `/<name>`: the bot answers it by itself |
 | `patterns` | Phrases with a `{date}` slot, e.g. `"schedule for {date}"` |
 
 Phrases are matched without regard to case, and the phrases of **every** language work for every user, so one phrase

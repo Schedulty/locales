@@ -42,7 +42,7 @@
   "bot": {
     "commands": {
       "dateFormat": {
-        "triggers": ["/dateformat", "date format"],
+        "triggers": ["date format"],
         "description": "Choose how dates are shown",
         "current": "Dates now look like {{example}}",
         "choose": "Choose a date format",
@@ -67,14 +67,14 @@
         "text": "Schedule of group “{{group}}”\nLast updated on {{date}} at {{time}}"
       },
       "invite": {
-        "triggers": ["/invite", "invite"],
+        "triggers": ["invite"],
         "description": "Invite friends and see how many people you have invited",
         "text": "Your invite code: {{code}}\nLink for friends: {{link}}\nYou have invited {{invited}}",
         "invited_one": "{{count}} person",
         "invited_other": "{{count}} people"
       },
       "link": {
-        "triggers": ["/link", "link accounts"],
+        "triggers": ["link accounts"],
         "description": "Link your accounts in different messengers",
         "code": "Your code: {{code}}\nSend “/link {{code}}” to the bot in another messenger before {{time}}, {{date}}. The code works once",
         "confirm": "The group and settings of this account will be replaced by those of the account where you got the code. Continue?",
@@ -95,7 +95,7 @@
         "text": "It is {{time}}, {{weekday}}, {{date}}, {{week}}"
       },
       "ping": {
-        "triggers": ["ping", "/ping"],
+        "triggers": ["ping"],
         "description": "Check that the bot answers",
         "text": "pong"
       },
@@ -111,7 +111,6 @@
         "weekTitle": "Week of {{from}} – {{to}}, {{week}}"
       },
       "setReferrer": {
-        "triggers": ["/setreferrer"],
         "description": "Enter the code of the person who invited you",
         "usage": "Send “/setreferrer” followed by the invite code, for example “/setreferrer AB12CD34”",
         "done": "Thanks! We saved who invited you",
@@ -123,11 +122,11 @@
       },
       "start": {
         "button": "Configure",
-        "triggers": ["/start", "setup"],
+        "triggers": ["setup"],
         "description": "Choose your city, school and group"
       },
       "status": {
-        "triggers": ["status", "/status"],
+        "triggers": ["status"],
         "description": "Service status",
         "text": "Services:",
         "service": "{{name}}: {{state}} · day {{day}} · 30 days {{month}}",
@@ -148,7 +147,7 @@
         "unavailable": "Status is unavailable right now ({{code}})."
       },
       "timeFormat": {
-        "triggers": ["/timeformat", "time format"],
+        "triggers": ["time format"],
         "description": "Choose how times are shown",
         "current": "Times now look like {{example}}",
         "choose": "Choose a time format",

@@ -6,6 +6,12 @@ Versions follow these rules:
 - **minor**: a new language, or a big change to an existing one;
 - **patch**: fixes and small additions.
 
+## 1.0.10
+
+- `bot.commands.*.triggers`: the `/<name>` entries are gone (`/start`, `/ping`, `/status`, `/dateformat`, `/invite`,
+  `/link`, `/setreferrer`, `/timeformat`); the bot answers `/<name>` of every command by itself. A trigger or
+  `button` must not start with `/`.
+
 ## 1.0.9
 
 - `bot.commands.export`: `text` now says the link will follow; new `ready` (`{{url}}`, `{{hours}}`) and `failed`,

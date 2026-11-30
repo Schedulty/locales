@@ -20,6 +20,20 @@ describe('checkLocales', () => {
     assert.deepEqual(checkLocales(real), []);
   });
 
+  it('reports a command trigger that starts with a slash', () => {
+    expectError(
+      mutate((f) => (f.en_US.bot.commands.help.triggers = ['/help'])),
+      'en_US: bot.commands.help.triggers "/help" starts with /',
+    );
+  });
+
+  it('reports a command button that starts with a slash', () => {
+    expectError(
+      mutate((f) => (f.en_US.bot.commands.help.button = '/help')),
+      'en_US: bot.commands.help.button "/help" starts with /',
+    );
+  });
+
   it('reports a key missing from a translation', () => {
     expectError(mutate((f) => delete f.en_US.bot.pagination.last), 'en_US: missing bot.pagination.last');
   });

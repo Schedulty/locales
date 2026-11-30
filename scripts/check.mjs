@@ -13,6 +13,7 @@ const SLOT = /\{(\w+)\}/g;
 const COMMAND_LIST = /^bot\.commands\.([^.]+)\.(triggers|patterns)$/;
 const DATE_LIST = /^bot\.dates\./;
 const OPTIONAL_KEY = /^bot\.commands\.[^.]+\.triggers$/;
+const COMMAND_PHRASE = /^bot\.commands\.[^.]+\.(button|triggers)$/;
 
 /** Slots each phrase list may use. bot-service implements the same slots; a new list needs both. */
 const LIST_SLOTS = [
@@ -43,6 +44,9 @@ function flatten(value, prefix, out) {
 const allowedSlots = (path) => LIST_SLOTS.find(([pattern]) => pattern.test(path))?.[1];
 
 function checkValue(locale, path, value, errors) {
+  // bot-service answers `/<name>` of every command itself and refuses to start on a phrase like this.
+  const slashed = COMMAND_PHRASE.test(path) && [value].flat().find((item) => String(item).startsWith('/'));
+  if (slashed) errors.push(`${locale}: ${path} "${slashed}" starts with /; the bot adds /<name> by itself`);
   const isList = COMMAND_LIST.test(path) || DATE_LIST.test(path);
   if (!isList) {
     if (typeof value !== 'string' || value.trim() === '') errors.push(`${locale}: ${path} must be a non-empty string`);
