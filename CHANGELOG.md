@@ -6,6 +6,12 @@ Versions follow these rules:
 - **minor**: a new language, or a big change to an existing one;
 - **patch**: fixes and small additions.
 
+## 1.0.11
+
+- `notifications.scheduleChanged` (`{{group}}`): the message about a change to a group's schedule.
+- `bot.commands.notifications`: the command that turns those messages on or off (`triggers`, `description`,
+  `currentOn`, `currentOff`, `choose`, `on`, `off`, `doneOn`, `doneOff`).
+
 ## 1.0.10
 
 - `bot.commands.*.triggers`: the `/<name>` entries are gone (`/start`, `/ping`, `/status`, `/dateformat`, `/invite`,

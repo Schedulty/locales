@@ -89,6 +89,17 @@
         "description": "Links to our communities",
         "text": "Website: https://schedulty.ru\nTelegram: https://t.me/schedulty_bot\nVK: https://vk.me/schedulty_bot"
       },
+      "notifications": {
+        "triggers": ["notifications"],
+        "description": "Turn messages about schedule changes on or off",
+        "currentOn": "The bot writes to you when your group's schedule changes",
+        "currentOff": "The bot does not write to you about schedule changes",
+        "choose": "Send messages about schedule changes?",
+        "on": "Send",
+        "off": "Do not send",
+        "doneOn": "Done. The bot will write when your group's schedule changes",
+        "doneOff": "Done. The bot will no longer write about schedule changes"
+      },
       "now": {
         "button": "Now",
         "description": "Current time, weekday, date and week",
@@ -236,5 +247,8 @@
       "notFound": "No matches",
       "cleared": "Filter reset"
     }
+  },
+  "notifications": {
+    "scheduleChanged": "The schedule of group “{{group}}” has changed. To see it, write “Schedule”.\n\nTo turn these messages off, write “Notifications”"
   }
 }
