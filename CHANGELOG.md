@@ -8,7 +8,7 @@ Versions follow these rules:
 
 ## 1.0.11
 
-- `notifications.scheduleChanged` (`{{group}}`): the message notification-service sends when a group's schedule changes.
+- `notifications.scheduleChanged` (`{{group}}`): the message about a change to a group's schedule.
 - `bot.commands.notifications`: the command that turns those messages on or off (`triggers`, `description`,
   `currentOn`, `currentOff`, `choose`, `on`, `off`, `doneOn`, `doneOff`).
 
